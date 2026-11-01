@@ -1,0 +1,8 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet"
+"C1,C2,C3,C5","4","0.1uF","","","","Capacitor_SMD:C_0805_2012Metric","~"
+"J1","1","Conn_01x04_Pin","","","","Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical","~"
+"J2","1","Conn_01x02_Pin","","","","Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical","~"
+"R1,R2","2","4.7k","","","","Resistor_SMD:R_0805_2012Metric","~"
+"U1","1","XIAO ESP32C3","","","","XIAO_ESP32C3:xiao_esp32c3","https://files.seeedstudio.com/wiki/Seeed-Studio-XIAO-ESP32/esp32-c3_datasheet.pdf"
+"U2","1","QMI8658A","","","","QMI8658A:LGA-14_L3.0-W2.5-P0.50-TL_QMI8658A","https://files.waveshare.com/wiki/common/QMI8658A.pdf"
+"U3","1","HX711","","","","Package_SO:SOIC-16_3.9x9.9mm_P1.27mm","https://web.archive.org/web/20220615044707/https://akizukidenshi.com/download/ds/avia/hx711.pdf"
