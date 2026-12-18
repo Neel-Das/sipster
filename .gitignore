@@ -1,0 +1,5 @@
+.DS_Store
+firmware/*-backups/
+firmware/_autosave-*
+firmware/#auto_saved_files#
+firmware/*.lck
